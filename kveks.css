@@ -1,0 +1,107 @@
+/* Общие стили для страницы */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4f1ea; /* Светлый, «бумажный» фон */
+    font-family: 'Georgia', 'Times New Roman', Times, serif; /* Классический шрифт для туристического текста */
+    color: #2c2b28;
+    line-height: 1.65; /* Удобный межстрочный интервал */
+}
+
+/* Контейнер для контента — ограничиваем ширину и центрируем */
+.page {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 40px 25px;
+    background-color: #ffffff;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Заголовок страницы */
+h1 {
+    font-size: 2.8em;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 30px;
+    color: #333024;
+    border-bottom: 2px solid #bfab7d;
+    display: inline-block;
+    width: 100%;
+    padding-bottom: 15px;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+/* Заголовки второго уровня (Что нужно успеть) */
+h2 {
+    font-size: 1.9em;
+    color: #1e4a3b;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: normal;
+    border-left: 5px solid #d4b87a;
+    padding-left: 20px;
+}
+
+/* Заголовки третьего уровня (названия достопримечательностей) */
+h3 {
+    font-size: 1.5em;
+    color: #333024;
+    margin-top: 35px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+/* Стили для абзацев — здесь добавляется «красная строка» (отступ в начале) */
+p {
+    text-indent: 20px;  /* Это и есть отступ первой строки (красная строка) */
+    margin-bottom: 5px;
+    text-align: justify; /* Выравнивание по ширине для аккуратного вида */
+}
+
+/* Убираем отступ у абзацев, которые идут сразу после картинок или заголовков,
+   чтобы не было двойного визуального отступа */
+img + p {
+    margin-top: 5px;
+}
+
+/* Стили для изображений — делаем их адаптивными и красиво вписываем в текст */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    border: 1px solid #e0dcd3;
+}
+
+/* Жирный шрифт */
+strong {
+    color: #333024;
+    font-weight: bold;
+}
+
+/* Курсив */
+em {
+    color: #76573b;
+    font-style: italic;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 700px) {
+    .page {
+        padding: 20px 15px;
+    }
+    h1 {
+        font-size: 2em;
+    }
+    h2 {
+        font-size: 1.6em;
+    }
+    p {
+        text-indent: 20px;
+    }
+}
